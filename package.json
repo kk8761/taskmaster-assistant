@@ -1,0 +1,14 @@
+{
+  "name": "taskmaster",
+  "version": "1.0.0",
+  "description": "Effortlessly manage your tasks, set reminders, and track progress with TaskMaster, your ultimate productivity companion.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.17.1",
+    "fs-extra": "^9.0.0"
+  }
+}
